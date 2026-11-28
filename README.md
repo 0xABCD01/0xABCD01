@@ -1,50 +1,78 @@
 <p align="center">
-  <img
-    src="./assets/inferno-banner.svg"
-    alt="A black banner over a lake of lava: a ring-of-fire eclipse, a hell gate burning on the hill with a horned cloaked watcher silhouetted in front of it, the handle written in flame gradient and glitching, and embers rising"
-    width="100%"
-  >
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.gif">
+    <img src="./assets/hero-light.gif" alt="Hafiar (0xABCD01) — Open-source contributor and security researcher. Hex-Bug lifts a Berry Coral magnifying glass, spots a shy bug behind code braces, and pops a mint patch onto it." width="840">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/roles.svg" alt="Areas of work: bug bounty, pentest, OSINT" width="410">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1400&color=FF6B8B&center=true&vCenter=true&width=640&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1400&color=C43658&center=true&vCenter=true&width=640&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1400&color=C43658&center=true&vCenter=true&width=640&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand." alt="Open-source patches, upstream fixes, and regression tests. Bug bounty and vulnerability research in local labs. Building small security tools I'd otherwise write by hand.">
+  </picture>
 </p>
 
-<img src="./assets/brazier.svg" align="right" width="252" alt="An iron brazier burning with tall flickering flames and rising embers, beside a horned cloaked watcher whose head turns and whose eyes burn briefly">
+<p align="center">
+  <a href="https://0xabcd01.github.io/"><img src="https://img.shields.io/badge/Portfolio-0xabcd01.github.io-C43658?style=flat&labelColor=232946" alt="Portfolio: 0xabcd01.github.io"></a>
+  <a href="https://x.com/VortexXzy"><img src="https://img.shields.io/badge/-@VortexXzy-525C82?style=flat&labelColor=232946&logo=x&logoColor=F1F3FF" alt="X: @VortexXzy"></a>
+  <a href="https://github.com/0xABCD01"><img src="https://img.shields.io/github/followers/0xABCD01?label=Followers&style=flat&labelColor=232946&color=1D7A5E&logo=github&logoColor=F1F3FF" alt="GitHub followers for 0xABCD01"></a>
+</p>
 
-# Hafiar
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-light.svg" alt="" width="840">
+  </picture>
+</p>
 
-Bug hunter, pentester, and OSINT investigator. I reproduce published vulnerabilities, run authorized engagements, and build the tools I would otherwise write by hand. I also audit open-source libraries and send the fixes upstream.
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-about-dark.svg"><img src="./assets/icon-about-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> About
 
-Personal site: [0xabcd01.github.io](https://0xabcd01.github.io)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mascot-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/mascot-light.svg">
+  <img src="./assets/mascot-light.svg" align="right" width="212" alt="Hex-Bug mascot holding a Berry Coral magnifying glass beside code braces and a verified mint check badge">
+</picture>
+
+I am **Hafiar** (`0xABCD01`), an open-source contributor and security researcher based in Indonesia. I work on bug bounty and vulnerability research, reproduce published advisories in isolated local labs, audit open-source libraries, and send fixes upstream.
+
+- Reproducing Drupal 11.4.x advisories in local containers, one repository per release.
+- Auditing fresh open-source releases and coordinating fixes with vendors and maintainers.
+- Turning repeated manual testing steps into small, focused tools.
+
+Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 
 <br clear="right">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=20304D&center=true&vCenter=true&width=600&lines=Forged+in+fire%2C+hunting+in+the+dark.;I+see+the+bugs+you+hide.;Your+move." alt="Forged in fire, hunting in the dark. I see the bugs you hide. Your move.">
-</p>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-recognition-dark.svg"><img src="./assets/icon-recognition-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Recognition
 
-<p align="center">
-  <img src="./assets/flame-divider.svg" alt="" width="560">
-</p>
-
-<p align="center">
-  <img src="./assets/watcher-eyes.svg" alt="Sharp slanted eyes in the dark with burning orange pupils, small flames flickering above the brows, and a slow heavy blink" width="180">
-</p>
-
-## <img src="./assets/icon-research.svg" width="20" height="20" align="left" alt=""> Research
-
-| Advisory | What it is | Score |
+| Program | Recognition | Details |
 |---|---|---|
-| [CVE-2026-41089](https://github.com/0xABCD01/CVE-2026-41089) | Netlogon CLDAP stack buffer overflow. One unauthenticated UDP packet to a domain controller. | CVSS 9.8, CWE-121 |
-| [CVE-2026-48866](https://github.com/0xABCD01/CVE-2026-48866) | Gravity Forms path traversal into arbitrary file deletion. | CVSS 9.6, CWE-22 |
-| [SA-CORE-2026-014](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) | Drupal `field_ui` render-array callback. RCE once a contributed module is in play. | Drupal 11.4.9, fixed in 11.4.10 |
+| **UNESCO Cybersecurity** | Hall of Fame (2026) | Listed for an Information Disclosure report on UNESCO resources. |
+| **KOMDIGI-CSIRT** | Hall of Fame & Elite | 80 points, 2 valid reports, 100% validity rate, **Heavy Hitter** badge. |
+| **Indonesian Government Institutions** | 10+ Appreciation Certificates | Awarded for responsibly disclosed vulnerability reports. |
 
-The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all three core advisories that 11.4.9 shipped with, including the two stored XSS issues. Every proof of concept runs against a local container, never a third-party host.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-light.svg" alt="" width="840">
+  </picture>
+</p>
 
-## <img src="./assets/icon-code.svg" width="20" height="20" align="left" alt=""> Open source
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-opensource-dark.svg"><img src="./assets/icon-opensource-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Open source
 
 89 pull requests across 52 projects: **37 merged**, **52 open**.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-summary-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pr-summary-light.svg">
+    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 89 pull requests across 52 projects — 37 merged (41.6%) and 52 open (58.4%)" width="840">
+  </picture>
+</p>
 
 ### Merged (37)
 
@@ -88,7 +116,8 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 | siemens/ix | [Skip the menu overflow indicator update when the menu is not rendered yet](https://github.com/siemens/ix/pull/3027) |
 | GoogleCloudPlatform/k8s-aibom | [Require the verifier module by version and drop the root replace directive](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/422) |
 
-### Open (52)
+<details>
+<summary><strong>Open (52)</strong> — click to expand full list</summary>
 
 | Project | Contribution |
 |---|---|
@@ -145,32 +174,29 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 | raystack/frontier | [Purge the project or group row when its create rolls back](https://github.com/raystack/frontier/pull/2066) |
 | raystack/apsara | [Start text filters on contains in data-view filter chips](https://github.com/raystack/apsara/pull/1025) |
 
-<p align="center">
-  <img src="./assets/shadow-walk.svg" alt="A stickman walks through rising embers while his shadow walks out of sync behind him, and halfway across two burning eyes open inside the shadow" width="560">
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xABCD01" alt="GitHub statistics for 0xABCD01">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0xABCD01" alt="Top languages by repository">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=0xABCD01&background=FBF3E4&stroke=E4D6B8&ring=C9962E&fire=C9962E&currStreakLabel=20304D&sideLabels=3A3A3A&currStreakNum=20304D&sideNums=20304D&dates=6B6B6B" alt="Contribution streak">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xABCD01&bg_color=FBF3E4&color=20304D&line=C9962E&point=B8935A&area=true&hide_border=true" alt="Contribution activity graph for 0xABCD01" width="820">
-</p>
+</details>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xABCD01/0xABCD01/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xABCD01/0xABCD01/output/github-contribution-grid-snake.svg">
-    <img alt="A snake eating its way through the contribution graph" src="https://raw.githubusercontent.com/0xABCD01/0xABCD01/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-light.svg" alt="" width="840">
   </picture>
 </p>
 
-## <img src="./assets/icon-tools.svg" width="20" height="20" align="left" alt=""> Tools
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-research-dark.svg"><img src="./assets/icon-research-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Security research & tools
+
+### Research
+
+| Advisory | What it is | Score |
+|---|---|---|
+| [CVE-2026-41089](https://github.com/0xABCD01/CVE-2026-41089) | Netlogon CLDAP stack buffer overflow. One unauthenticated UDP packet to a domain controller. | CVSS 9.8, CWE-121 |
+| [CVE-2026-48866](https://github.com/0xABCD01/CVE-2026-48866) | Gravity Forms path traversal into arbitrary file deletion. | CVSS 9.6, CWE-22 |
+| [SA-CORE-2026-014](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) | Drupal `field_ui` render-array callback. RCE once a contributed module is in play. | Drupal 11.4.9, fixed in 11.4.10 |
+
+The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all three core advisories that 11.4.9 shipped with, including the two stored XSS issues. Every proof of concept runs against a local container, never a third-party host.
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-tools-dark.svg"><img src="./assets/icon-tools-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> Tools
 
 | Repository | What it does |
 |---|---|
@@ -182,40 +208,73 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 | [crystal-cavern](https://github.com/0xABCD01/crystal-cavern) | Puzzle game written in C++17 and compiled to WebAssembly, no runtime dependencies. [Play it](https://0xabcd01.github.io/crystal-cavern/). |
 
 <p align="center">
-  <img src="./assets/wolf.svg" alt="An angular wolf silhouette with a mane of small flames on a rock under an ember moon throws its head back to howl, a puff of ember breath escaping, its eye burning" width="560">
-</p>
-
-## <img src="./assets/icon-now.svg" width="20" height="20" align="left" alt=""> Currently
-
-- Building reproductions for Drupal 11.4.x advisories, one repository per release.
-- Auditing fresh open-source releases. Five reports are sitting with vendors and maintainers right now.
-- Turning the parts of pentesting I repeat by hand into small tools.
-
-<p align="center">
-  <img src="./assets/the-watcher.svg" alt="A horned cloaked watcher stands motionless on a hill split by glowing lava cracks, lava flowing from beneath his feet, embers rising; after a long stillness his head turns and his eyes burn orange, hold, and go dark" width="560">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,go,php,ts,cpp,rust,bash,docker,linux,git&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,go,php,ts,cpp,rust,bash,docker,linux,git&theme=light">
+    <img src="https://skillicons.dev/icons?i=py,go,php,ts,cpp,rust,bash,docker,linux,git&theme=light" alt="Skills: Python, Go, PHP, TypeScript, C++, Rust, Bash, Docker, Linux, Git">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/rooftop.svg" alt="A black skyline under an ember moon; one rooftop burns with flickering flames and rising smoke, and a lone figure stands on the tallest roof, coat fluttering, watching" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-light.svg" alt="" width="840">
+  </picture>
 </p>
 
-## <img src="./assets/icon-contact.svg" width="20" height="20" align="left" alt=""> Contact
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-activity-dark.svg"><img src="./assets/icon-activity-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> GitHub activity
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xABCD01/0xABCD01/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xABCD01/0xABCD01/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/0xABCD01/0xABCD01/output/github-contribution-grid-snake.svg" alt="Contribution graph snake animation for 0xABCD01">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=0xABCD01&background=141726&border=2D3354&stroke=2D3354&ring=FF6B8B&fire=FF6B8B&currStreakLabel=FF6B8B&sideLabels=A4ACC9&currStreakNum=F1F3FF&sideNums=F1F3FF&dates=A4ACC9&border_radius=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=0xABCD01&background=F6F7FC&border=DDE3F4&stroke=DDE3F4&ring=C43658&fire=C43658&currStreakLabel=C43658&sideLabels=525C82&currStreakNum=232946&sideNums=232946&dates=525C82&border_radius=16">
+    <img src="https://streak-stats.demolab.com?user=0xABCD01&background=F6F7FC&border=DDE3F4&stroke=DDE3F4&ring=C43658&fire=C43658&currStreakLabel=C43658&sideLabels=525C82&currStreakNum=232946&sideNums=232946&dates=525C82&border_radius=16" alt="GitHub contribution streak stats for 0xABCD01">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0xABCD01&bg_color=141726&border_color=2D3354&color=A4ACC9&title_color=F1F3FF&line=9BB0FF&point=FF6B8B&area=true&area_color=2B345E&radius=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0xABCD01&bg_color=F6F7FC&border_color=DDE3F4&color=525C82&title_color=232946&line=8FA5FF&point=C43658&area=true&area_color=DCE4FF&radius=16">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0xABCD01&bg_color=F6F7FC&border_color=DDE3F4&color=525C82&title_color=232946&line=8FA5FF&point=C43658&area=true&area_color=DCE4FF&radius=16" alt="Contribution activity graph for 0xABCD01" width="840">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-light.svg" alt="" width="840">
+  </picture>
+</p>
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-contact-dark.svg"><img src="./assets/icon-contact-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Contact
+
+- Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 - X: [@VortexXzy](https://x.com/VortexXzy)
 - Bug reports and questions: open an issue on the relevant repository.
 
 <p align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=default" alt="A random programming joke">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img src="./assets/footer-light.svg" alt="Hex-Bug waving goodbye: Thanks for stopping by. Focused issues, security notes, and pull requests are always welcome." width="840">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/mark.svg" alt="" width="52">
-</p>
-
-<p align="center">
-  <img src="./assets/embers.svg" alt="Dark smoke layers drift against each other through rising embers while a small figure walks far behind them with two burning eyes, half hidden" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=0xABCD01&style=flat-square&color=B8935A" alt="Profile view counter">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=0xABCD01&style=flat&color=FF6B8B&label=Profile+views">
+    <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=0xABCD01&style=flat&color=C43658&label=Profile+views">
+    <img src="https://komarev.com/ghpvc/?username=0xABCD01&style=flat&color=C43658&label=Profile+views" alt="Profile view counter">
+  </picture>
 </p>

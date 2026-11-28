@@ -1,115 +1,32 @@
-# Motion system — inferno set (v4)
+# Motion system — Soft Studio
 
-Theme chain: v1 lucu-seram (Halloween) → v3 "seram, bukan seram horror"
-(eerie watcher) → v4, in the user's words: **seram dark laki banget,
-berapi-api, dan unik**. Seriously dark, very masculine, on fire, unique.
-Still no horror: no ghosts, no gore, no jumpscare. Fire and darkness.
+Design family built around **Hex-Bug**, a rounded periwinkle bug-bot with blinking eyes, blush cheeks, and springy Berry Coral antennae. Every original animated asset is generated from one shared character rig in [`generate_soft_studio.py`](./generate_soft_studio.py) for both light and dark modes.
 
-The watcher from v3 stays, rebuilt broader — wide shoulder bar, angled
-torso, thick strokes, wide stance — and his eyes now burn orange (ember
-shell, pale core) instead of glowing red. Fire runs through every scene:
-a fire line under the banner, a brazier, lava cracks in the hill, a
-burning rooftop, rising embers everywhere, a howling wolf, and a shadow
-whose own eyes burn back at you.
+## Palette tokens
 
-Built with the motion skills in `~/workspace/custom-skills/`
-(`motion-design`, `motion-foundations`, `motion-patterns`,
-`motion-advanced`). Generator: `generate_inferno.py`.
-
-## Personality: TENSE + FIERCE
-
-The watcher keeps the slow v3 timing (stillness is the threat). Fire is
-the fast layer: flame flicker is irregular — three uneven keyframe stops
-at ~1 s, per-flame duration and negative delay so no two flames sync —
-and embers rise at crawl speed, drifting sideways as they fade.
-
-## Tokens
-
-| Token | Value | Used for |
+| Role | Light | Dark |
 |---|---|---|
-| smooth | `cubic-bezier(0.22, 1, 0.36, 1)` | walks across frame |
-| sine | `cubic-bezier(0.37, 0, 0.63, 1)` | living loops, smoke at 2x |
-| sharp | `cubic-bezier(0.4, 0, 0.2, 1)` | glitch cuts, eye opening |
-| flicker | ~0.9-1.2 s, irregular stops | every flame (FLICK) |
-| quick | 0.56 s | stickman walk cycle, wing flaps |
-| slow | 9-11 s | watcher cycle (head turn + burning eyes) |
-| crawl | 5-8 s rise / 22-38 s travel | embers, crows, smoke pass |
+| Canvas | `#F6F7FC` | `#141726` |
+| Surface | `#FFFFFF` | `#1C2036` |
+| Border | `#DDE3F4` | `#2D3354` |
+| Primary ink | `#232946` | `#F1F3FF` |
+| Secondary ink | `#525C82` | `#A4ACC9` |
+| Pastel primary fill / art | `#DCE4FF` / `#8FA5FF` | `#2B345E` / `#9BB0FF` |
+| Accent Berry Coral | `#C43658` | `#FF6B8B` |
+| Merged semantic (ink / fill) | `#1D7A5E` / `#D7F5EA` | `#6EE7B7` / `#18352E` |
 
-Rules kept: transform + opacity only; every entrance has an exit;
-stagger in the 0.05-0.10 ratio band; `@media (prefers-reduced-motion:
-reduce)` disables all animation.
+## Motion rules
 
-Palette: black `#07070a`, charcoal silhouettes, ember orange `#ff6a00`,
-flame gold `#ffb347`, pale core `#ffe9b0`. The handle is set in a flame
-gradient (core → gold → ember). Red survives only inside the glitch
-slices' timing — the slices themselves are cream and ember now.
+- **Spring physics for mascot & micro-accents only:** ease-out-back (`cubic-bezier(0.34, 1.56, 0.64, 1)` in SVG; analytical damped spring with ~12–14% overshoot in the hero GIF) plus ~110–140 ms secondary follow-through lag on both antennae.
+- **Static typography:** headings, handles, and stat counters never bounce, shimmer, or glitch.
+- **Frame-0 poster:** every animation opens on a balanced resting frame so static previews and initial paints look finished.
+- **Reduced motion:** all animated SVGs include `@media (prefers-reduced-motion: reduce)` to freeze motion cleanly.
 
-## The watcher cycle (shared behaviour)
+## Assets
 
-Same 11 s choreography as v3, defined once in the generator (`WATCH`):
-stillness → breathing → head turns toward the viewer (46-60%) → eyes
-burn, hold → eyes go dark, head returns → stillness. Reused in the
-banner, the brazier, and the-watcher.
-
-## Scenes
-
-1. **inferno-banner** — ember moon behind drifting smoke, a crow
-   crossing, the watcher on the hill, the handle in flame gradient
-   glitching in slices, a terminal typing `> forged in fire, hunting in
-   the dark_`, embers rising over a full-width line of flickering fire.
-2. **brazier** — an iron brazier with a tall flame, sparks rising, warm
-   glow pulsing; the broad watcher stands beside it, running the cycle.
-3. **watcher-eyes** — sharp slanted eyes, burning orange pupils with
-   pale cores, small flames flickering above the brows, embers drifting
-   up, slow heavy blink.
-4. **flame-divider** — a charred line, a cluster of three flames in the
-   middle, single flames at the sides, glowing line-ends, rising embers.
-5. **shadow-walk** — the stickman walks through embers; his shadow walks
-   out of sync, and halfway across two burning eyes open *inside the
-   shadow* and look back. The unique one.
-6. **the-watcher** — the broad watcher on a hill split by pulsing lava
-   cracks, embers rising around him, ember moon, one crow late.
-7. **wolf** — an angular wolf on a rock under the ember moon: head
-   throws back to howl on a 9 s cycle, a puff of ember breath escapes,
-   tail sways, one eye burns.
-8. **rooftop** — black skyline, flickering orange windows, one rooftop
-   openly burning (flames + rising smoke), the watcher on the tallest
-   roof with his coat fluttering.
-9. **embers** — dark smoke layers counter-drifting through rising
-   embers; far behind them a small figure walks with two burning eyes,
-   half hidden, never hurrying.
-
-The contribution snake is on fire too: `snake.yml` passes
-`color_snake=#ff6a00` and ember-ramp `color_dots` for both palettes.
-
-## v5 — api neraka (hellfire pass, same day)
-
-The user pushed the vibe further: "vibes api neraka yang membara"
-(blazing hellfire). Same set, intensified, no new files:
-
-- The watcher grows **horns and a cloak** (one `watcher()` change, so he
-  upgrades in the banner, brazier, and the-watcher at once) and stands
-  silhouetted in front of a **burning hell gate** on the banner hill.
-- The banner moon becomes a **ring-of-fire eclipse** (annular, gradient
-  ring, black core) and the fire line becomes a **lava lake**: gradient
-  band, pulsing bubbles, fewer but larger flames on its surface.
-- the-watcher gets **lava flows** pouring from beneath the watcher's
-  feet; the divider lines turn molten (pulsing ember); the wolf grows a
-  **flame mane** and a flame tail-tip; a second rooftop catches fire;
-  the closing strip gains falling **ash** over the smoke and embers.
-
-## v5.1 — realistic fire (same day)
-
-The user asked for the fire itself to look more realistic ("cari yang
-lebih realistis"). Researched first (dev.to's SVG fire work + layered
-CSS flame studies), then rebuilt `flame()` once — every scene inherits:
-
-- Irregular multi-tongue path instead of the symmetric teardrop; no two
-  tongues the same height.
-- Bottom-anchored radial gradient: white-hot core → gold → orange →
-  deep red edge (real flames are a white-to-orange-to-dark transition,
-  not flat yellow/orange).
-- `feTurbulence` + `feDisplacementMap` (fractalNoise 0.035/0.11, scale
-  13) tearing the flame edges, applied only at s >= 0.7 where it reads.
-- A blurred glow copy behind each flame, pulsing on its own slow cycle.
-- Smoke wisps rising and fading above the brazier and the hell gate.
+1. **Hero (`hero-light.gif`, `hero-dark.gif`)** — `840×270`, 20 fps, 6.0 s seamless loop rendered locally via Playwright + Chromium + Pillow. Still editorial card on the left; right studio stage where Hex-Bug lifts a Berry Coral magnifying glass, spots a shy bug peeking from behind `{ }`, and pops a Mint patch onto it.
+2. **Mascot companion (`mascot-light.svg`, `mascot-dark.svg`)** — Hex-Bug beside the About section holding its Berry Coral magnifying glass with gentle breathing bob, blinking, and lagged antenna sway.
+3. **Section divider (`divider-light.svg`, `divider-dark.svg`)** — tapered hairline flanking a `{ }` pill where mini Hex-Bug hops subtly while Berry Coral pulse dots radiate outward.
+4. **PR summary bar (`pr-summary-light.svg`, `pr-summary-dark.svg`)** — exact 37/89 (41.6%) merged vs 52/89 (58.4%) open progress bar with a restrained sheen sweep over the merged segment.
+5. **Waving footer (`footer-light.svg`, `footer-dark.svg`)** — Hex-Bug waving goodbye with spring arm follow-through and a gently floating Berry Coral heart beside static closing copy.
+6. **Section micro-icons (`icon-*-{light,dark}.svg`)** — seven `24×24` rounded Soft Studio tiles for section headings.
