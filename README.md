@@ -44,9 +44,9 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 
 ## <img src="./assets/icon-code.svg" width="20" height="20" align="left" alt=""> Open source
 
-86 pull requests across 52 projects: **31 merged**, **55 open**.
+89 pull requests across 52 projects: **37 merged**, **52 open**.
 
-### Merged (31)
+### Merged (37)
 
 | Project | Contribution |
 |---|---|
@@ -81,13 +81,18 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 | thedotmack/claude-mem | [Detect the legacy shell alias in install/update/doctor and warn when the worker runs outside the resolved plugin root](https://github.com/thedotmack/claude-mem/pull/6300) |
 | thedotmack/claude-mem | [Stop the cache sweep pruning a version folder whose recorded Claude process is still alive](https://github.com/thedotmack/claude-mem/pull/6352) |
 | grafana/loki | [Drain the pattern aggregation buffer on Stop so buffered patterns survive shutdown](https://github.com/grafana/loki/pull/26663) |
+| WordPress/sqlite-database-integration | [Pass workflow values via env in release workflows](https://github.com/WordPress/sqlite-database-integration/pull/604) |
+| thedotmack/claude-mem | [Keep truncated My Work answers for diagnosis, fix the limit error's advice, and let focus skip a request](https://github.com/thedotmack/claude-mem/pull/6441) |
+| thedotmack/claude-mem | [Attribute requests to their session's agent after it ends](https://github.com/thedotmack/claude-mem/pull/6507) |
+| thedotmack/claude-mem | [Size the Claude condense ask by the observer output cap](https://github.com/thedotmack/claude-mem/pull/6508) |
+| siemens/ix | [Skip the menu overflow indicator update when the menu is not rendered yet](https://github.com/siemens/ix/pull/3027) |
+| GoogleCloudPlatform/k8s-aibom | [Require the verifier module by version and drop the root replace directive](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/422) |
 
-### Open (55)
+### Open (52)
 
 | Project | Contribution |
 |---|---|
 | WordPress/sqlite-database-integration | [Split MySQL Proxy result packets at the maximum packet length](https://github.com/WordPress/sqlite-database-integration/pull/601) |
-| WordPress/sqlite-database-integration | [Pass workflow values via env in release workflows](https://github.com/WordPress/sqlite-database-integration/pull/604) |
 | pypi/warehouse | [Fix footer color contrast and landmark coverage](https://github.com/pypi/warehouse/pull/20882) |
 | pypi/warehouse | [Make search-button focus visible and stop the classifier filter trapping keyboard focus](https://github.com/pypi/warehouse/pull/20884) |
 | pypi/inspector | [Normalize archive member names so bad directory entries are browsable](https://github.com/pypi/inspector/pull/336) |
@@ -100,13 +105,13 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 | micropython/micropython | [Support converting int subclass instances to float](https://github.com/micropython/micropython/pull/19904) |
 | charmbracelet/x | [Stop the ANSI decoder panicking on sequences with more than 32 parameters](https://github.com/charmbracelet/x/pull/1040) |
 | sherlock-project/sherlock | [Stop usernames escaping the output folder in result filenames](https://github.com/sherlock-project/sherlock/pull/3211) |
+| sherlock-project/sherlock | [Treat an empty username as illegal for every site](https://github.com/sherlock-project/sherlock/pull/3262) |
 | google/go-containerregistry | [Write cached layers via a temporary file so concurrent readers never see a partial layer](https://github.com/google/go-containerregistry/pull/2505) |
 | elastic/beats | [Report queue filled.pct as 0 when the queue has no finite limit](https://github.com/elastic/beats/pull/54652) |
 | caddyserver/certmagic | [Wait for an in-flight managed certificate load before failing a handshake](https://github.com/caddyserver/certmagic/pull/429) |
 | PHP-CS-Fixer/PHP-CS-Fixer | [Run BracesFixer after MethodArgumentSpaceFixer so ensure_fully_multiline signatures converge in one run](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9950) |
 | projectdiscovery/nuclei-templates | [Add an active-probe template for CVE-2026-129289, PHP-FPM request smuggling via an unread request body](https://github.com/projectdiscovery/nuclei-templates/pull/18049) |
 | DataDog/helm-charts | [Use the OpenMetrics V2 check config for datadog-operator metrics](https://github.com/DataDog/helm-charts/pull/3096) |
-| thedotmack/claude-mem | [Keep truncated My Work answers for diagnosis, fix the limit error's advice, and let focus skip a request](https://github.com/thedotmack/claude-mem/pull/6441) |
 | openai/tiktoken | [Stop redact.py skipping tracked files with non-ASCII names](https://github.com/openai/tiktoken/pull/646) |
 | anthropics/claude-quickstarts | [Return the real error from the customer-support chat route and show it in the chat UI](https://github.com/anthropics/claude-quickstarts/pull/568) |
 | cloudflare/cloudflared | [Keep the service token file when a Linux service install fails](https://github.com/cloudflare/cloudflared/pull/1806) |
@@ -114,7 +119,6 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 | NVIDIA/NVSentinel | [Classify NICs by PCI address so RDMA renames cannot swap roles](https://github.com/NVIDIA/NVSentinel/pull/2522) |
 | google/adk-go | [Replay empty-text thinking blocks as thinking instead of redacted_thinking](https://github.com/google/adk-go/pull/2488) |
 | google/xmc | [Persist STOPPED when a deleting JobSet's stored execution is STOPPING](https://github.com/google/xmc/pull/1764) |
-| GoogleCloudPlatform/k8s-aibom | [Require the verifier module by version and drop the root replace directive](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/422) |
 | anthropics/claude-quickstarts | [Detect Web Component radios in browser snapshots and refuse clicks on disabled elements](https://github.com/anthropics/claude-quickstarts/pull/569) |
 | cloudflare/pingora | [Flush HTTP/1 Content-Length bodies after each write](https://github.com/cloudflare/pingora/pull/1147) |
 | salesforce/sfdx-lwc-jest | [Resolve 'lwc' to the CommonJS build of @lwc/engine-dom in the Jest resolver](https://github.com/salesforce/sfdx-lwc-jest/pull/529) |
@@ -122,7 +126,6 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 | oracle/karpenter-provider-oci | [Stop placement fan-out on 429 throttling errors](https://github.com/oracle/karpenter-provider-oci/pull/121) |
 | SAP/abap-cleaner | [Stop the unused-parameters rule flagging parameters assigned via ASSIGN COMPONENT](https://github.com/SAP/abap-cleaner/pull/613) |
 | IBM/mcp-context-forge | [Skip SSRF and DNS validation for oauth_config.token_issuer](https://github.com/IBM/mcp-context-forge/pull/7683) |
-| siemens/ix | [Skip the menu overflow indicator update when the menu is not rendered yet](https://github.com/siemens/ix/pull/3027) |
 | datastax/astra-db-ts | [Fix UUID.getTimestamp() overflowing to 1969/1970 for v1 UUIDs](https://github.com/datastax/astra-db-ts/pull/144) |
 | alphagov/smart-answers | [Fix Child Benefit tax calculator rounding to match ITEPA 2003 s. 681C](https://github.com/alphagov/smart-answers/pull/7878) |
 | bbc/typescript-docs-verifier | [Fix CodeBlockExtractor misparsing of ignore comments, inner fences, and TSX casing](https://github.com/bbc/typescript-docs-verifier/pull/45) |
