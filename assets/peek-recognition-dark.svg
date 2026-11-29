@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 148" width="184" height="148" role="img" aria-label="Hex-Bug peeking cheerfully over a Soft Studio recognition star card">
+  <title>Hex-Bug Recognition Peek</title>
+  <defs>
+    
+    <linearGradient id="prk-body-grad" x1="18%" y1="8%" x2="84%" y2="94%">
+      <stop offset="0%" stop-color="#C4D2FF"/>
+      <stop offset="48%" stop-color="#9BB0FF"/>
+      <stop offset="100%" stop-color="#748CEB"/>
+    </linearGradient>
+    <linearGradient id="prk-shy-grad" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FFB8C8"/>
+      <stop offset="55%" stop-color="#FF8DA6"/>
+      <stop offset="100%" stop-color="#E06381"/>
+    </linearGradient>
+    
+    <clipPath id="prk-clip"><rect x="3" y="3" width="178" height="142" rx="22"/></clipPath>
+    <style>
+      .prk-peek { transform-box: fill-box; transform-origin: center bottom; animation: prk-bob 4.2s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+      .prk-ant-l { transform-box: fill-box; transform-origin: 92% 95%; animation: prk-al 4.2s cubic-bezier(0.34, 1.56, 0.64, 1) -0.14s infinite; }
+      .prk-ant-r { transform-box: fill-box; transform-origin: 8% 95%; animation: prk-ar 4.2s cubic-bezier(0.34, 1.56, 0.64, 1) -0.14s infinite; }
+      .prk-eyes { transform-box: fill-box; transform-origin: center; animation: prk-blink 5.0s ease-in-out infinite; }
+      .prk-star { transform-box: fill-box; transform-origin: center; animation: prk-st 3.2s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+      .prk-sp { transform-box: fill-box; transform-origin: center; animation: prk-tw 3.8s ease-in-out infinite; }
+      @keyframes prk-bob { 0%, 100% { transform: translateY(0px); } 45% { transform: translateY(-6px); } 78% { transform: translateY(1px); } }
+      @keyframes prk-al { 0%, 100% { transform: rotate(0deg); } 46% { transform: rotate(-10deg); } 80% { transform: rotate(4deg); } }
+      @keyframes prk-ar { 0%, 100% { transform: rotate(0deg); } 46% { transform: rotate(10deg); } 80% { transform: rotate(-4deg); } }
+      @keyframes prk-blink { 0%, 44%, 50%, 100% { transform: scaleY(1); } 47% { transform: scaleY(0.1); } }
+      @keyframes prk-st { 0%, 100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.13) rotate(8deg); } }
+      @keyframes prk-tw { 0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.9; } 50% { transform: scale(0.55) rotate(30deg); opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .prk-peek, .prk-ant-l, .prk-ant-r, .prk-eyes, .prk-star, .prk-sp { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#prk-clip)">
+    <rect x="3" y="3" width="178" height="142" fill="#141726"/>
+    <circle cx="92" cy="72" r="56" fill="#2B345E" opacity="0.30"/>
+
+    <!-- Floating studio sparkles -->
+    <g transform="translate(30, 32)">
+      <path class="prk-sp" d="M 0 -6 L 1.5 -1.5 L 6 0 L 1.5 1.5 L 0 6 L -1.5 1.5 L -6 0 L -1.5 -1.5 Z" fill="#FF6B8B"/>
+    </g>
+    <g transform="translate(154, 42)">
+      <circle class="prk-sp" cx="0" cy="0" r="3.4" fill="#6EE7B7"/>
+    </g>
+
+    <!-- Hex-Bug peeking over the top edge of the Hall of Fame card! -->
+    <g transform="translate(92, 74) scale(0.76)">
+      <g class="prk-peek">
+        
+      
+      <g transform="translate(-13, -27)">
+        <g class="prk-ant-l">
+          <path d="M 0 2 Q -5 -13, -15 -22" fill="none" stroke="#C7D4FF" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="-16" cy="-23" r="5.6" fill="#FF6B8B" stroke="#1C223B" stroke-width="1.8"/>
+          <circle cx="-17.7" cy="-24.6" r="1.7" fill="#FFFFFF" opacity="0.82"/>
+        </g>
+      </g>
+      <g transform="translate(13, -27)">
+        <g class="prk-ant-r">
+          <path d="M 0 2 Q 5 -13, 15 -22" fill="none" stroke="#C7D4FF" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="16" cy="-23" r="5.6" fill="#FF6B8B" stroke="#1C223B" stroke-width="1.8"/>
+          <circle cx="14.3" cy="-24.6" r="1.7" fill="#FFFFFF" opacity="0.82"/>
+        </g>
+      </g>
+      
+      <path d="M 0 -29 C 15 -29, 27 -24, 33 -13 C 38 -3, 38 11, 33 21 C 27 31, 15 35, 0 35 C -15 35, -27 31, -33 21 C -38 11, -38 -3, -33 -13 C -27 -24, -15 -29, 0 -29 Z" fill="url(#prk-body-grad)" stroke="#1C223B" stroke-width="2.7" stroke-linejoin="round"/>
+      <path d="M -19 19 C -12 13, 12 13, 19 19 C 16 28, 9 32, 0 32 C -9 32, -16 28, -19 19 Z" fill="#2B345E" opacity="0.58"/>
+      <path d="M -21 -17 C -15 -23, -6 -25, 3 -24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.55"/>
+      <circle cx="-25.5" cy="-11.5" r="2.1" fill="#FFFFFF" opacity="0.50"/>
+      <ellipse cx="-21.5" cy="9.5" rx="5.6" ry="3.2" fill="#FF6B8B" opacity="0.42"/>
+      <ellipse cx="21.5" cy="9.5" rx="5.6" ry="3.2" fill="#FF6B8B" opacity="0.42"/>
+      <g transform="translate(0, 0.5)">
+        <g class="prk-eyes">
+          <g transform="translate(-12.5, 0)">
+            <ellipse cx="0" cy="0" rx="4.4" ry="5.5" fill="#232946"/>
+            <circle cx="-1.5" cy="-2.0" r="1.75" fill="#FFFFFF"/>
+            <circle cx="1.6" cy="1.9" r="0.85" fill="#FFFFFF" opacity="0.85"/>
+          </g>
+          <g transform="translate(12.5, 0)">
+            <ellipse cx="0" cy="0" rx="4.4" ry="5.5" fill="#232946"/>
+            <circle cx="-1.5" cy="-2.0" r="1.75" fill="#FFFFFF"/>
+            <circle cx="1.6" cy="1.9" r="0.85" fill="#FFFFFF" opacity="0.85"/>
+          </g>
+        </g>
+      </g>
+      <path d="M -4.6 9.5 Q 0 13.8, 4.6 9.5" fill="none" stroke="#232946" stroke-width="2.4" stroke-linecap="round"/>
+      
+    
+      </g>
+    </g>
+
+    <!-- Foreground Soft Studio Recognition Card -->
+    <g transform="translate(22, 82)">
+      <rect x="0" y="0" width="140" height="54" rx="14" fill="#1C2036" stroke="#2D3354" stroke-width="1.6"/>
+      <!-- Tiny paws resting right on the top rim of the card -->
+      <ellipse cx="36" cy="1" rx="9" ry="5.5" fill="#9BB0FF" stroke="#1C223B" stroke-width="2"/>
+      <ellipse cx="104" cy="1" rx="9" ry="5.5" fill="#9BB0FF" stroke="#1C223B" stroke-width="2"/>
+
+      <!-- Berry Coral Hall-of-Fame shield & pulsing star -->
+      <g transform="translate(28, 28)">
+        <circle cx="0" cy="0" r="15" fill="#2B345E"/>
+        <g class="prk-star">
+          <path d="M 0 -9.5 L 2.7 -3.2 L 9.5 -2.5 L 4.3 2.0 L 5.8 8.8 L 0 5.3 L -5.8 8.8 L -4.3 2.0 L -9.5 -2.5 L -2.7 -3.2 Z" fill="#FF6B8B"/>
+        </g>
+      </g>
+
+      <!-- Clean static label bars & pill -->
+      <text x="53" y="24" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#F1F3FF">Hall of Fame</text>
+      <rect x="53" y="31" width="72" height="12" rx="6" fill="#18352E"/>
+      <text x="89" y="40" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="600" fill="#6EE7B7">100% valid</text>
+    </g>
+  </g>
+  <rect x="3" y="3" width="178" height="142" rx="22" fill="none" stroke="#2D3354" stroke-width="1.5"/>
+</svg>

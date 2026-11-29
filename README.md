@@ -8,9 +8,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1400&color=FF6B8B&center=true&vCenter=true&width=640&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1400&color=C43658&center=true&vCenter=true&width=640&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1400&color=C43658&center=true&vCenter=true&width=640&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand." alt="Open-source patches, upstream fixes, and regression tests. Bug bounty and vulnerability research in local labs. Building small security tools I'd otherwise write by hand.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=FF6B8B&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;89+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;89+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;89+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts." alt="Open-source patches, upstream fixes, and regression tests. Bug bounty and vulnerability research in local labs. Building small security tools I'd otherwise write by hand. 89 pull requests across 52 open-source projects. Reproducible advisories — local containers, never third-party hosts.">
   </picture>
 </p>
 
@@ -31,9 +31,9 @@
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-about-dark.svg"><img src="./assets/icon-about-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> About
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/mascot-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/mascot-light.svg">
-  <img src="./assets/mascot-light.svg" align="right" width="212" alt="Hex-Bug mascot holding a Berry Coral magnifying glass beside code braces and a verified mint check badge">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mascot-3d-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/mascot-3d-light.gif">
+  <img src="./assets/mascot-3d-light.gif" align="right" width="224" alt="3D Soft Studio Hex-Bug bouncing on a studio pedestal holding a Berry Coral magnifying glass beside a floating mint verified check badge">
 </picture>
 
 I am **Hafiar** (`0xABCD01`), an open-source contributor and security researcher based in Indonesia. I work on bug bounty and vulnerability research, reproduce published advisories in isolated local labs, audit open-source libraries, and send fixes upstream.
@@ -46,13 +46,27 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 
 <br clear="right">
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-light.svg" alt="" width="840">
+  </picture>
+</p>
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-recognition-dark.svg"><img src="./assets/icon-recognition-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Recognition
 
-| Program | Recognition | Details |
-|---|---|---|
-| **UNESCO Cybersecurity** | Hall of Fame (2026) | Listed for an Information Disclosure report on UNESCO resources. |
-| **KOMDIGI-CSIRT** | Hall of Fame & Elite | 80 points, 2 valid reports, 100% validity rate, **Heavy Hitter** badge. |
-| **Indonesian Government Institutions** | 10+ Appreciation Certificates | Awarded for responsibly disclosed vulnerability reports. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/peek-recognition-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/peek-recognition-light.svg">
+  <img src="./assets/peek-recognition-light.svg" align="right" width="176" alt="Hex-Bug peeking cheerfully over a Soft Studio Hall of Fame star card">
+</picture>
+
+- **UNESCO Cybersecurity Hall of Fame (2026)** — Listed for an Information Disclosure report on UNESCO resources.
+- **KOMDIGI-CSIRT Hall of Fame & Elite** — 80 points, 2 valid reports, 100% validity rate, **Heavy Hitter** badge.
+- **Indonesian Government Institutions** — 10+ appreciation certificates for responsibly disclosed vulnerability reports.
+
+<br clear="right">
 
 <p align="center">
   <picture>
@@ -235,6 +249,18 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/soft-studio-dark/3-stats.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/soft-studio-light/3-stats.svg">
+    <img src="./profile-summary-card-output/soft-studio-light/3-stats.svg" alt="GitHub stats summary card for 0xABCD01" width="388">
+  </picture><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/soft-studio-dark/4-productive-time.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/soft-studio-light/4-productive-time.svg">
+    <img src="./profile-summary-card-output/soft-studio-light/4-productive-time.svg" alt="Productive commit hours in Asia/Jakarta for 0xABCD01" width="388">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=0xABCD01&background=141726&border=2D3354&stroke=2D3354&ring=FF6B8B&fire=FF6B8B&currStreakLabel=FF6B8B&sideLabels=A4ACC9&currStreakNum=F1F3FF&sideNums=F1F3FF&dates=A4ACC9&border_radius=16">
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=0xABCD01&background=F6F7FC&border=DDE3F4&stroke=DDE3F4&ring=C43658&fire=C43658&currStreakLabel=C43658&sideLabels=525C82&currStreakNum=232946&sideNums=232946&dates=525C82&border_radius=16">
     <img src="https://streak-stats.demolab.com?user=0xABCD01&background=F6F7FC&border=DDE3F4&stroke=DDE3F4&ring=C43658&fire=C43658&currStreakLabel=C43658&sideLabels=525C82&currStreakNum=232946&sideNums=232946&dates=525C82&border_radius=16" alt="GitHub contribution streak stats for 0xABCD01">
@@ -259,9 +285,25 @@ The [Drupal lab](https://github.com/0xABCD01/drupal-11.4.9-vuln-lab) covers all 
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-contact-dark.svg"><img src="./assets/icon-contact-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Contact
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/peek-contact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/peek-contact-light.svg">
+  <img src="./assets/peek-contact-light.svg" align="right" width="176" alt="Hex-Bug peeking cheerfully over a Soft Studio mail envelope with a Berry Coral heart seal">
+</picture>
+
 - Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 - X: [@VortexXzy](https://x.com/VortexXzy)
 - Bug reports and questions: open an issue on the relevant repository.
+
+<br clear="right">
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg">
+    <img src="./assets/wave-light.svg" alt="" width="840">
+  </picture>
+</p>
 
 <p align="center">
   <picture>

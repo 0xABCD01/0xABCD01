@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#DCE4FF" stroke="#DDE3F4" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><style>.it-c{animation:it-b 2.2s ease-in-out infinite}@keyframes it-b{0%,40%,100%{opacity:1}65%{opacity:.28}}@media(prefers-reduced-motion:reduce){.it-c{animation:none!important}}</style><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#DCE4FF" stroke="#DDE3F4" stroke-width="1.2"/>
           <rect x="5.6" y="6.6" width="12.8" height="10.8" rx="3" fill="#FFFFFF" stroke="#232946" stroke-width="1.5"/>
           <path d="M 8.4 10.4 L 10.6 12.2 L 8.4 14" fill="none" stroke="#C43658" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-          <line x1="12.2" y1="14" x2="15.4" y2="14" stroke="#232946" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <line class="it-c" x1="12.2" y1="14" x2="15.4" y2="14" stroke="#232946" stroke-width="1.7" stroke-linecap="round"/></svg>

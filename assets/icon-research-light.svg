@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#DCE4FF" stroke="#DDE3F4" stroke-width="1.2"/>
-          <circle cx="10.8" cy="10.8" r="4.6" fill="#FFFFFF" stroke="#C43658" stroke-width="1.9"/>
-          <line x1="14.3" y1="14.3" x2="18.2" y2="18.2" stroke="#C43658" stroke-width="2.2" stroke-linecap="round"/>
-          <circle cx="9.4" cy="9.4" r="1.1" fill="#8FA5FF"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><style>.is-g{transform-box:fill-box;transform-origin:center;animation:is-t 4.0s cubic-bezier(.34,1.56,.64,1) infinite}@keyframes is-t{0%,100%{transform:rotate(0)}35%{transform:rotate(-11deg)}70%{transform:rotate(6deg)}}@media(prefers-reduced-motion:reduce){.is-g{animation:none!important}}</style><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#DCE4FF" stroke="#DDE3F4" stroke-width="1.2"/>
+          <g class="is-g">
+            <circle cx="10.8" cy="10.8" r="4.6" fill="#FFFFFF" stroke="#C43658" stroke-width="1.9"/>
+            <line x1="14.3" y1="14.3" x2="18.2" y2="18.2" stroke="#C43658" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="9.4" cy="9.4" r="1.1" fill="#8FA5FF"/>
+          </g></svg>

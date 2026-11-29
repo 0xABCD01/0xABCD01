@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 56" width="840" height="56" role="img" aria-label="Soft Studio animated wave strip">
+  <title>Soft Studio Animated Wave Strip</title>
+  <defs>
+    <linearGradient id="wv-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="10%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="90%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="wv-mask"><rect x="0" y="0" width="840" height="56" fill="url(#wv-fade)"/></mask>
+    <linearGradient id="wv-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2B345E" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#2B345E" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .wv-back { animation: wv-drift-l 11s linear infinite; }
+      .wv-front { animation: wv-drift-r 8.5s linear infinite; }
+      .wv-dot-1 { transform-box: fill-box; transform-origin: center; animation: wv-bob 3.2s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
+      .wv-dot-2 { transform-box: fill-box; transform-origin: center; animation: wv-bob 3.6s cubic-bezier(0.37, 0, 0.63, 1) -1.2s infinite; }
+      .wv-dot-3 { transform-box: fill-box; transform-origin: center; animation: wv-bob 3.0s cubic-bezier(0.37, 0, 0.63, 1) -2.1s infinite; }
+      @keyframes wv-drift-l { from { transform: translateX(0px); } to { transform: translateX(-840px); } }
+      @keyframes wv-drift-r { from { transform: translateX(-840px); } to { transform: translateX(0px); } }
+      @keyframes wv-bob { 0%, 100% { transform: translateY(0px) scale(1); } 50% { transform: translateY(-6px) scale(1.16); } }
+      @media (prefers-reduced-motion: reduce) { .wv-back, .wv-front, .wv-dot-1, .wv-dot-2, .wv-dot-3 { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g mask="url(#wv-mask)">
+    <path class="wv-back" d="M 0 32 C 140 10, 280 50, 420 30 C 560 10, 700 50, 840 32 C 980 10, 1120 50, 1260 30 C 1400 10, 1540 50, 1680 32 L 1680 56 L 0 56 Z" fill="url(#wv-fill)"/>
+    <path class="wv-front" d="M 0 36 C 140 52, 280 16, 420 36 C 560 52, 700 16, 840 36 C 980 52, 1120 16, 1260 36 C 1400 52, 1540 16, 1680 36" fill="none" stroke="#9BB0FF" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/>
+    <!-- Gentle crest accents -->
+    <g transform="translate(210, 20)"><circle class="wv-dot-1" cx="0" cy="0" r="3.4" fill="#FF6B8B"/></g>
+    <g transform="translate(420, 18)">
+      <path class="wv-dot-2" d="M 0 -5.5 L 1.4 -1.4 L 5.5 0 L 1.4 1.4 L 0 5.5 L -1.4 1.4 L -5.5 0 L -1.4 -1.4 Z" fill="#6EE7B7"/>
+    </g>
+    <g transform="translate(630, 22)"><circle class="wv-dot-3" cx="0" cy="0" r="3.2" fill="#9BB0FF"/></g>
+  </g>
+</svg>

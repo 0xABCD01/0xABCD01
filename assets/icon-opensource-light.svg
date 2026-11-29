@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#D7F5EA" stroke="#1D7A5E" stroke-opacity="0.3" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><style>.io-d{transform-box:fill-box;transform-origin:center;animation:io-p 3.0s cubic-bezier(.34,1.56,.64,1) infinite}@keyframes io-p{0%,100%{transform:scale(1)}50%{transform:scale(1.24)}}@media(prefers-reduced-motion:reduce){.io-d{animation:none!important}}</style><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#D7F5EA" stroke="#1D7A5E" stroke-opacity="0.3" stroke-width="1.2"/>
           <circle cx="8.5" cy="7.5" r="2.1" fill="none" stroke="#1D7A5E" stroke-width="1.7"/>
           <circle cx="8.5" cy="16.5" r="2.1" fill="none" stroke="#1D7A5E" stroke-width="1.7"/>
-          <circle cx="15.8" cy="16.5" r="2.1" fill="none" stroke="#1D7A5E" stroke-width="1.7"/>
+          <circle class="io-d" cx="15.8" cy="16.5" r="2.1" fill="#D7F5EA" stroke="#1D7A5E" stroke-width="1.7"/>
           <line x1="8.5" y1="9.6" x2="8.5" y2="14.4" stroke="#1D7A5E" stroke-width="1.7" stroke-linecap="round"/>
           <path d="M 10.6 7.5 C 14.4 7.5, 15.8 9.8, 15.8 14.4" fill="none" stroke="#1D7A5E" stroke-width="1.7" stroke-linecap="round"/></svg>

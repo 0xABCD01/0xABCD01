@@ -1,3 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#DCE4FF" stroke="#DDE3F4" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><style>.iv-d{transform-box:fill-box;transform-origin:center;animation:iv-p 2.8s cubic-bezier(.34,1.56,.64,1) infinite}@keyframes iv-p{0%,100%{transform:scale(1)}50%{transform:scale(1.36)}}@media(prefers-reduced-motion:reduce){.iv-d{animation:none!important}}</style><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#DCE4FF" stroke="#DDE3F4" stroke-width="1.2"/>
           <path d="M 5.5 13.5 H 8.4 L 10.4 8.2 L 13.4 15.8 L 15.4 11.5 H 18.5" fill="none" stroke="#232946" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="10.4" cy="8.2" r="1.6" fill="#C43658"/></svg>
+          <circle class="iv-d" cx="10.4" cy="8.2" r="1.65" fill="#C43658"/></svg>

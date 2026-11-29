@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#2B345E" stroke="#2D3354" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><style>.ic-d{transform-box:fill-box;transform-origin:center;animation:ic-b 3.0s cubic-bezier(.34,1.56,.64,1) infinite}@keyframes ic-b{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-1.3px) scale(1.18)}}@media(prefers-reduced-motion:reduce){.ic-d{animation:none!important}}</style><rect x="1.5" y="1.5" width="21" height="21" rx="7" fill="#2B345E" stroke="#2D3354" stroke-width="1.2"/>
           <rect x="5.5" y="7.2" width="13" height="9.6" rx="2.6" fill="#1C2036" stroke="#F1F3FF" stroke-width="1.5"/>
           <path d="M 6.5 8.5 L 12 12.6 L 17.5 8.5" fill="none" stroke="#F1F3FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="17.2" cy="7.4" r="2" fill="#FF6B8B"/></svg>
+          <circle class="ic-d" cx="17.2" cy="7.4" r="2" fill="#FF6B8B"/></svg>

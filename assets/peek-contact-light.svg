@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 140" width="184" height="140" role="img" aria-label="Hex-Bug peeking over a Soft Studio envelope with a Berry Coral seal">
+  <title>Hex-Bug Contact Peek</title>
+  <defs>
+    
+    <linearGradient id="pct-body-grad" x1="18%" y1="8%" x2="84%" y2="94%">
+      <stop offset="0%" stop-color="#B8C7FF"/>
+      <stop offset="48%" stop-color="#8FA5FF"/>
+      <stop offset="100%" stop-color="#6E87EE"/>
+    </linearGradient>
+    <linearGradient id="pct-shy-grad" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#F8BAC9"/>
+      <stop offset="55%" stop-color="#E98AA2"/>
+      <stop offset="100%" stop-color="#D16984"/>
+    </linearGradient>
+    
+    <clipPath id="pct-clip"><rect x="3" y="3" width="178" height="134" rx="22"/></clipPath>
+    <style>
+      .pct-peek { transform-box: fill-box; transform-origin: center bottom; animation: pct-bob 3.8s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+      .pct-ant-l { transform-box: fill-box; transform-origin: 92% 95%; animation: pct-al 3.8s cubic-bezier(0.34, 1.56, 0.64, 1) -0.14s infinite; }
+      .pct-ant-r { transform-box: fill-box; transform-origin: 8% 95%; animation: pct-ar 3.8s cubic-bezier(0.34, 1.56, 0.64, 1) -0.14s infinite; }
+      .pct-eyes { transform-box: fill-box; transform-origin: center; animation: pct-blink 4.8s ease-in-out infinite; }
+      .pct-seal { transform-box: fill-box; transform-origin: center; animation: pct-sl 3.0s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+      .pct-sp { transform-box: fill-box; transform-origin: center; animation: pct-tw 3.6s ease-in-out infinite; }
+      @keyframes pct-bob { 0%, 100% { transform: translateY(0px); } 48% { transform: translateY(-5.5px); } 82% { transform: translateY(1px); } }
+      @keyframes pct-al { 0%, 100% { transform: rotate(0deg); } 48% { transform: rotate(-9deg); } 82% { transform: rotate(4deg); } }
+      @keyframes pct-ar { 0%, 100% { transform: rotate(0deg); } 48% { transform: rotate(9deg); } 82% { transform: rotate(-4deg); } }
+      @keyframes pct-blink { 0%, 54%, 60%, 100% { transform: scaleY(1); } 57% { transform: scaleY(0.1); } }
+      @keyframes pct-sl { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+      @keyframes pct-tw { 0%, 100% { transform: translateY(0px) scale(1); opacity: 0.9; } 50% { transform: translateY(-4px) scale(0.7); opacity: 0.4; } }
+      @media (prefers-reduced-motion: reduce) { .pct-peek, .pct-ant-l, .pct-ant-r, .pct-eyes, .pct-seal, .pct-sp { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#pct-clip)">
+    <rect x="3" y="3" width="178" height="134" fill="#F6F7FC"/>
+    <circle cx="92" cy="70" r="54" fill="#DCE4FF" opacity="0.58"/>
+
+    <g transform="translate(152, 30)">
+      <path class="pct-sp" d="M 0 -5.5 L 1.4 -1.4 L 5.5 0 L 1.4 1.4 L 0 5.5 L -1.4 1.4 L -5.5 0 L -1.4 -1.4 Z" fill="#1D7A5E"/>
+    </g>
+    <g transform="translate(32, 42)">
+      <circle class="pct-sp" cx="0" cy="0" r="3.2" fill="#C43658"/>
+    </g>
+
+    <!-- Hex-Bug peeking cheerfully behind the envelope -->
+    <g transform="translate(92, 70) scale(0.74)">
+      <g class="pct-peek">
+        
+      
+      <g transform="translate(-13, -27)">
+        <g class="pct-ant-l">
+          <path d="M 0 2 Q -5 -13, -15 -22" fill="none" stroke="#232946" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="-16" cy="-23" r="5.6" fill="#C43658" stroke="#232946" stroke-width="1.8"/>
+          <circle cx="-17.7" cy="-24.6" r="1.7" fill="#FFFFFF" opacity="0.82"/>
+        </g>
+      </g>
+      <g transform="translate(13, -27)">
+        <g class="pct-ant-r">
+          <path d="M 0 2 Q 5 -13, 15 -22" fill="none" stroke="#232946" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="16" cy="-23" r="5.6" fill="#C43658" stroke="#232946" stroke-width="1.8"/>
+          <circle cx="14.3" cy="-24.6" r="1.7" fill="#FFFFFF" opacity="0.82"/>
+        </g>
+      </g>
+      
+      <path d="M 0 -29 C 15 -29, 27 -24, 33 -13 C 38 -3, 38 11, 33 21 C 27 31, 15 35, 0 35 C -15 35, -27 31, -33 21 C -38 11, -38 -3, -33 -13 C -27 -24, -15 -29, 0 -29 Z" fill="url(#pct-body-grad)" stroke="#232946" stroke-width="2.7" stroke-linejoin="round"/>
+      <path d="M -19 19 C -12 13, 12 13, 19 19 C 16 28, 9 32, 0 32 C -9 32, -16 28, -19 19 Z" fill="#DCE4FF" opacity="0.58"/>
+      <path d="M -21 -17 C -15 -23, -6 -25, 3 -24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.55"/>
+      <circle cx="-25.5" cy="-11.5" r="2.1" fill="#FFFFFF" opacity="0.50"/>
+      <ellipse cx="-21.5" cy="9.5" rx="5.6" ry="3.2" fill="#C43658" opacity="0.30"/>
+      <ellipse cx="21.5" cy="9.5" rx="5.6" ry="3.2" fill="#C43658" opacity="0.30"/>
+      <g transform="translate(0, 0.5)">
+        <g class="pct-eyes">
+          <g transform="translate(-12.5, 0)">
+            <ellipse cx="0" cy="0" rx="4.4" ry="5.5" fill="#232946"/>
+            <circle cx="-1.5" cy="-2.0" r="1.75" fill="#FFFFFF"/>
+            <circle cx="1.6" cy="1.9" r="0.85" fill="#FFFFFF" opacity="0.85"/>
+          </g>
+          <g transform="translate(12.5, 0)">
+            <ellipse cx="0" cy="0" rx="4.4" ry="5.5" fill="#232946"/>
+            <circle cx="-1.5" cy="-2.0" r="1.75" fill="#FFFFFF"/>
+            <circle cx="1.6" cy="1.9" r="0.85" fill="#FFFFFF" opacity="0.85"/>
+          </g>
+        </g>
+      </g>
+      <path d="M -4.6 9.5 Q 0 13.8, 4.6 9.5" fill="none" stroke="#232946" stroke-width="2.4" stroke-linecap="round"/>
+      
+    
+      </g>
+    </g>
+
+    <!-- Foreground Soft Studio Envelope -->
+    <g transform="translate(28, 76)">
+      <rect x="0" y="0" width="128" height="52" rx="13" fill="#FFFFFF" stroke="#DDE3F4" stroke-width="1.6"/>
+      <!-- Envelope flap lines -->
+      <path d="M 6 6 L 64 31 L 122 6" fill="none" stroke="#DDE3F4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 8 46 L 44 24" fill="none" stroke="#DDE3F4" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+      <path d="M 120 46 L 84 24" fill="none" stroke="#DDE3F4" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+      <!-- Cute paws holding top rim -->
+      <ellipse cx="30" cy="1" rx="8.5" ry="5.2" fill="#8FA5FF" stroke="#232946" stroke-width="2"/>
+      <ellipse cx="98" cy="1" rx="8.5" ry="5.2" fill="#8FA5FF" stroke="#232946" stroke-width="2"/>
+      <!-- Berry Coral heart seal -->
+      <g transform="translate(64, 29)">
+        <g class="pct-seal">
+          <circle cx="0" cy="0" r="10.5" fill="#C43658"/>
+          <path d="M 0 -1.2 C 0 -4.2, -4.4 -4.6, -4.4 -1.4 C -4.4 1.3, 0 4.0, 0 4.0 C 0 4.0, 4.4 1.3, 4.4 -1.4 C 4.4 -4.6, 0 -4.2, 0 -1.2 Z" fill="#FFFFFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x="3" y="3" width="178" height="134" rx="22" fill="none" stroke="#DDE3F4" stroke-width="1.5"/>
+</svg>

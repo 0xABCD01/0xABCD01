@@ -1,0 +1,52 @@
+name: Generate profile summary cards
+
+permissions:
+  contents: write
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate light base summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Asia/Jakarta
+          THEME: nord_bright
+          ANIMATION: load
+          AUTO_PUSH: false
+
+      - name: Generate dark base summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Asia/Jakarta
+          THEME: github_dark
+          ANIMATION: load
+          AUTO_PUSH: false
+
+      - name: Apply Soft Studio palette tokens
+        run: python3 assets/recolor_summary_cards.py
+
+      - name: Commit updated Soft Studio summary cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output/soft-studio-light profile-summary-card-output/soft-studio-dark
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Soft Studio profile summary cards"
+            git push
+          fi
