@@ -8,9 +8,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=FF6B8B&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;89+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;89+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;89+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts." alt="Open-source patches, upstream fixes, and regression tests. Bug bounty and vulnerability research in local labs. Building small security tools I'd otherwise write by hand. 89 pull requests across 52 open-source projects. Reproducible advisories — local containers, never third-party hosts.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=FF6B8B&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;90+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;90+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;90+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts." alt="Open-source patches, upstream fixes, and regression tests. Bug bounty and vulnerability research in local labs. Building small security tools I'd otherwise write by hand. 90 pull requests across 52 open-source projects. Reproducible advisories — local containers, never third-party hosts.">
   </picture>
 </p>
 
@@ -78,17 +78,17 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-opensource-dark.svg"><img src="./assets/icon-opensource-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Open source
 
-89 pull requests across 52 projects: **37 merged**, **52 open**.
+90 pull requests across 52 projects: **39 merged**, **51 open**.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-summary-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/pr-summary-light.svg">
-    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 89 pull requests across 52 projects — 37 merged (41.6%) and 52 open (58.4%)" width="840">
+    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 90 pull requests across 52 projects — 39 merged (43.3%) and 51 open (56.7%)" width="840">
   </picture>
 </p>
 
-### Merged (37)
+### Merged (39)
 
 | Project | Contribution |
 |---|---|
@@ -129,9 +129,11 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | thedotmack/claude-mem | [Size the Claude condense ask by the observer output cap](https://github.com/thedotmack/claude-mem/pull/6508) |
 | siemens/ix | [Skip the menu overflow indicator update when the menu is not rendered yet](https://github.com/siemens/ix/pull/3027) |
 | GoogleCloudPlatform/k8s-aibom | [Require the verifier module by version and drop the root replace directive](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/422) |
+| thedotmack/claude-mem | [A landed entry with no text no longer fails the review on both tries (#6568)](https://github.com/thedotmack/claude-mem/pull/6570) |
+| raystack/apsara | [Start text filters on contains in data-view filter chips](https://github.com/raystack/apsara/pull/1025) |
 
 <details>
-<summary><strong>Open (52)</strong> — click to expand full list</summary>
+<summary><strong>Open (51)</strong> — click to expand full list</summary>
 
 | Project | Contribution |
 |---|---|
@@ -186,7 +188,6 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | Telefonica/mistica-web | [Render the Placeholder svg as block so it obeys the declared height](https://github.com/Telefonica/mistica-web/pull/1830) |
 | raystack/frontier | [Support all RQL schema fields in SearchOrganizations filters](https://github.com/raystack/frontier/pull/2065) |
 | raystack/frontier | [Purge the project or group row when its create rolls back](https://github.com/raystack/frontier/pull/2066) |
-| raystack/apsara | [Start text filters on contains in data-view filter chips](https://github.com/raystack/apsara/pull/1025) |
 
 </details>
 
