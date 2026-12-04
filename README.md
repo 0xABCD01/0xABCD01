@@ -78,17 +78,17 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-opensource-dark.svg"><img src="./assets/icon-opensource-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Open source
 
-90 pull requests across 51 projects: **40 merged**, **50 open**.
+90 pull requests across 51 projects: **41 merged**, **49 open**.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-summary-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/pr-summary-light.svg">
-    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 90 pull requests across 51 projects — 40 merged (44.4%) and 50 open (55.6%)" width="840">
+    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 90 pull requests across 51 projects — 41 merged (45.6%) and 49 open (54.4%)" width="840">
   </picture>
 </p>
 
-### Merged (40)
+### Merged (41)
 
 | Project | Contribution |
 |---|---|
@@ -132,9 +132,10 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | thedotmack/claude-mem | [A landed entry with no text no longer fails the review on both tries (#6568)](https://github.com/thedotmack/claude-mem/pull/6570) |
 | raystack/apsara | [Start text filters on contains in data-view filter chips](https://github.com/raystack/apsara/pull/1025) |
 | thedotmack/claude-mem | [Drop unusable review fields on the retry instead of failing the refresh](https://github.com/thedotmack/claude-mem/pull/6663) |
+| google/adk-go | [Replay empty-text thinking blocks as thinking instead of redacted_thinking](https://github.com/google/adk-go/pull/2488) |
 
 <details>
-<summary><strong>Open (50)</strong> — click to expand full list</summary>
+<summary><strong>Open (49)</strong> — click to expand full list</summary>
 
 | Project | Contribution |
 |---|---|
@@ -163,7 +164,6 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | cloudflare/cloudflared | [Keep the service token file when a Linux service install fails](https://github.com/cloudflare/cloudflared/pull/1806) |
 | cloudflare/pingora | [Preserve HTTP version and reason phrase in HeaderSerde round-trips](https://github.com/cloudflare/pingora/pull/1146) |
 | NVIDIA/NVSentinel | [Classify NICs by PCI address so RDMA renames cannot swap roles](https://github.com/NVIDIA/NVSentinel/pull/2522) |
-| google/adk-go | [Replay empty-text thinking blocks as thinking instead of redacted_thinking](https://github.com/google/adk-go/pull/2488) |
 | google/xmc | [Persist STOPPED when a deleting JobSet's stored execution is STOPPING](https://github.com/google/xmc/pull/1764) |
 | anthropics/claude-quickstarts | [Detect Web Component radios in browser snapshots and refuse clicks on disabled elements](https://github.com/anthropics/claude-quickstarts/pull/569) |
 | cloudflare/pingora | [Flush HTTP/1 Content-Length bodies after each write](https://github.com/cloudflare/pingora/pull/1147) |

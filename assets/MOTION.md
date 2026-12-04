@@ -29,6 +29,6 @@ Design family built around **Hex-Bug**, a rounded periwinkle bug-bot with blinki
 3. **Hex-Bug peek companions (`peek-recognition-{light,dark}.svg`, `peek-contact-{light,dark}.svg`)** — Hex-Bug peeking over a Hall-of-Fame star card next to Recognition and a Berry-sealed studio envelope next to Contact.
 4. **Section divider (`divider-light.svg`, `divider-dark.svg`)** — placed between every major section boundary; tapered hairline flanking a `{ }` pill cradling mini Hex-Bug with outward Berry Coral pulse beads.
 5. **Animated section micro-icons (`icon-*-{light,dark}.svg`)** — seven `24×24` rounded Soft Studio tiles with subtle loops (blink, star pulse, merge node pulse, glass tilt, prompt blink, sparkline peak breathe, envelope seal bob).
-6. **PR summary bar (`pr-summary-light.svg`, `pr-summary-dark.svg`)** — exact 40/90 (44.4%) merged vs 50/90 (55.6%) open progress bar with a restrained sheen sweep.
+6. **PR summary bar (`pr-summary-light.svg`, `pr-summary-dark.svg`)** — exact 41/90 (45.6%) merged vs 49/90 (54.4%) open progress bar with a restrained sheen sweep.
 7. **Wave strip (`wave-light.svg`, `wave-dark.svg`)** — `840×56` dual-layer counter-drifting Soft Studio sine waves with Berry Coral, Mint, and Periwinkle crest accents bridging Contact into the footer.
 8. **Waving footer (`footer-light.svg`, `footer-dark.svg`)** — Hex-Bug waving goodbye with spring arm follow-through and a floating Berry Coral heart beside static closing copy.

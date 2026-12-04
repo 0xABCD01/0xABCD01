@@ -314,11 +314,11 @@ def build_hero_html(mode: str) -> str:
     <g transform="translate(38, 204)">
       <rect x="0" y="0" width="118" height="30" rx="15" fill="{t['mint_fill']}" stroke="{t['mint_ink']}" stroke-opacity="0.28" stroke-width="1.2"/>
       <circle cx="15" cy="15" r="4" fill="{t['mint_ink']}"/>
-      <text x="26" y="19.5" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="600" fill="{t['mint_ink']}">40 merged</text>
+      <text x="26" y="19.5" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="600" fill="{t['mint_ink']}">41 merged</text>
 
       <rect x="128" y="0" width="114" height="30" rx="15" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1.2"/>
       <circle cx="143" cy="15" r="4" fill="{t['art']}"/>
-      <text x="154" y="19.5" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="500" fill="{t['ink_sec']}">50 open</text>
+      <text x="154" y="19.5" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="500" fill="{t['ink_sec']}">49 open</text>
 
       <rect x="252" y="0" width="116" height="30" rx="15" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1.2"/>
       <text x="266" y="19.5" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="500" fill="{t['ink_sec']}">51 projects</text>
@@ -765,11 +765,11 @@ def build_divider_svg(mode: str) -> str:
 def build_pr_summary_svg(mode: str) -> str:
     t = THEMES[mode]
     bar_w = 780.0
-    merged_w = round(bar_w * (40.0 / 90.0), 1)
+    merged_w = round(bar_w * (41.0 / 90.0), 1)
     gap = 4.0
     open_x = round(30.0 + merged_w + gap, 1)
     open_w = round(bar_w - merged_w - gap, 1)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 104" width="840" height="104" role="img" aria-label="Open source pull request summary: 90 pull requests across 51 projects, 40 merged and 50 open">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 104" width="840" height="104" role="img" aria-label="Open source pull request summary: 90 pull requests across 51 projects, 41 merged and 49 open">
   <title>Open Source Pull Request Summary — 90 PRs across 51 projects</title>
   <defs>
     <clipPath id="pr-merged-clip"><rect x="30" y="62" width="{merged_w}" height="16" rx="8"/></clipPath>
@@ -800,17 +800,17 @@ def build_pr_summary_svg(mode: str) -> str:
   <g transform="translate(566, 20)">
     <rect x="0" y="0" width="122" height="28" rx="14" fill="{t['mint_fill']}" stroke="{t['mint_ink']}" stroke-opacity="0.28" stroke-width="1.2"/>
     <circle class="pr-dot" cx="15" cy="14" r="4" fill="{t['mint_ink']}"/>
-    <text x="26" y="18.2" font-family="{FONT_MONO}" font-size="12.5" font-weight="600" fill="{t['mint_ink']}">40 merged</text>
+    <text x="26" y="18.2" font-family="{FONT_MONO}" font-size="12.5" font-weight="600" fill="{t['mint_ink']}">41 merged</text>
     <rect x="132" y="0" width="112" height="28" rx="14" fill="{t['pastel_fill']}" stroke="{t['art']}" stroke-opacity="0.4" stroke-width="1.2"/>
     <circle cx="147" cy="14" r="4" fill="{t['art']}"/>
-    <text x="158" y="18.2" font-family="{FONT_MONO}" font-size="12.5" font-weight="600" fill="{t['ink']}">50 open</text>
+    <text x="158" y="18.2" font-family="{FONT_MONO}" font-size="12.5" font-weight="600" fill="{t['ink']}">49 open</text>
   </g>
   <rect x="30" y="62" width="780" height="16" rx="8" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1.1"/>
   <rect x="30" y="62" width="{merged_w}" height="16" rx="8" fill="{t['mint_ink']}"/>
   <g clip-path="url(#pr-merged-clip)"><rect class="pr-shimmer" x="30" y="60" width="110" height="20" fill="url(#pr-shimmer-grad)"/></g>
   <rect x="{open_x}" y="62" width="{open_w}" height="16" rx="8" fill="{t['art']}"/>
-  <text x="32" y="92" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{t['mint_ink']}">44.4% merged</text>
-  <text x="808" y="92" text-anchor="end" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{t['ink_sec']}">55.6% open</text>
+  <text x="32" y="92" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{t['mint_ink']}">45.6% merged</text>
+  <text x="808" y="92" text-anchor="end" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{t['ink_sec']}">54.4% open</text>
 </svg>
 """
 
