@@ -8,9 +8,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=FF6B8B&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;90+pull+requests+across+51+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;90+pull+requests+across+51+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;90+pull+requests+across+51+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts." alt="Open-source patches, upstream fixes, and regression tests. Bug bounty and vulnerability research in local labs. Building small security tools I'd otherwise write by hand. 90 pull requests across 51 open-source projects. Reproducible advisories — local containers, never third-party hosts.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=FF6B8B&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;92+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;92+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;92+pull+requests+across+52+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts." alt="Open-source patches, upstream fixes, and regression tests. Bug bounty and vulnerability research in local labs. Building small security tools I'd otherwise write by hand. 92 pull requests across 52 open-source projects. Reproducible advisories — local containers, never third-party hosts.">
   </picture>
 </p>
 
@@ -78,13 +78,13 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-opensource-dark.svg"><img src="./assets/icon-opensource-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Open source
 
-90 pull requests across 51 projects: **41 merged**, **49 open**.
+92 pull requests across 52 projects: **41 merged**, **51 open**.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-summary-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/pr-summary-light.svg">
-    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 90 pull requests across 51 projects — 41 merged (45.6%) and 49 open (54.4%)" width="840">
+    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 92 pull requests across 52 projects — 41 merged (44.6%) and 51 open (55.4%)" width="840">
   </picture>
 </p>
 
@@ -135,7 +135,7 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | google/adk-go | [Replay empty-text thinking blocks as thinking instead of redacted_thinking](https://github.com/google/adk-go/pull/2488) |
 
 <details>
-<summary><strong>Open (49)</strong> — click to expand full list</summary>
+<summary><strong>Open (51)</strong> — click to expand full list</summary>
 
 | Project | Contribution |
 |---|---|
@@ -167,6 +167,8 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | google/xmc | [Persist STOPPED when a deleting JobSet's stored execution is STOPPING](https://github.com/google/xmc/pull/1764) |
 | anthropics/claude-quickstarts | [Detect Web Component radios in browser snapshots and refuse clicks on disabled elements](https://github.com/anthropics/claude-quickstarts/pull/569) |
 | cloudflare/pingora | [Flush HTTP/1 Content-Length bodies after each write](https://github.com/cloudflare/pingora/pull/1147) |
+| cloudflare/cfssl | [csr: keep CA basicConstraints when delegation is enabled](https://github.com/cloudflare/cfssl/pull/1470) |
+| cloudflare/cfssl | [initca: compare the full public key in RenewFromSigner](https://github.com/cloudflare/cfssl/pull/1471) |
 | grab/cursor-talk-to-figma-mcp | [Reject WebSocket upgrades from untrusted origins](https://github.com/grab/cursor-talk-to-figma-mcp/pull/202) |
 | oracle/karpenter-provider-oci | [Stop placement fan-out on 429 throttling errors](https://github.com/oracle/karpenter-provider-oci/pull/121) |
 | SAP/abap-cleaner | [Stop the unused-parameters rule flagging parameters assigned via ASSIGN COMPONENT](https://github.com/SAP/abap-cleaner/pull/613) |
