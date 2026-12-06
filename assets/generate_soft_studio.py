@@ -769,8 +769,8 @@ def build_pr_summary_svg(mode: str) -> str:
     gap = 4.0
     open_x = round(30.0 + merged_w + gap, 1)
     open_w = round(bar_w - merged_w - gap, 1)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 104" width="840" height="104" role="img" aria-label="Open source pull request summary: 92 pull requests across 52 projects, 41 merged and 51 open">
-  <title>Open Source Pull Request Summary — 92 PRs across 52 projects</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 104" width="840" height="104" role="img" aria-label="Open source pull request summary: 92 pull requests across 51 projects, 41 merged and 51 open">
+  <title>Open Source Pull Request Summary — 92 PRs across 51 projects</title>
   <defs>
     <clipPath id="pr-merged-clip"><rect x="30" y="62" width="{merged_w}" height="16" rx="8"/></clipPath>
     <linearGradient id="pr-shimmer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
