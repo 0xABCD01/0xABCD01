@@ -78,17 +78,17 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-opensource-dark.svg"><img src="./assets/icon-opensource-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Open source
 
-92 pull requests across 51 projects: **41 merged**, **51 open**.
+92 pull requests across 51 projects: **43 merged**, **49 open**.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-summary-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/pr-summary-light.svg">
-    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 92 pull requests across 51 projects — 41 merged (44.6%) and 51 open (55.4%)" width="840">
+    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 92 pull requests across 51 projects — 43 merged (46.7%) and 49 open (53.3%)" width="840">
   </picture>
 </p>
 
-### Merged (41)
+### Merged (43)
 
 | Project | Contribution |
 |---|---|
@@ -133,9 +133,11 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | raystack/apsara | [Start text filters on contains in data-view filter chips](https://github.com/raystack/apsara/pull/1025) |
 | thedotmack/claude-mem | [Drop unusable review fields on the retry instead of failing the refresh](https://github.com/thedotmack/claude-mem/pull/6663) |
 | google/adk-go | [Replay empty-text thinking blocks as thinking instead of redacted_thinking](https://github.com/google/adk-go/pull/2488) |
+| raystack/frontier | [Set a connection deadline before the SMTP greeting is read](https://github.com/raystack/frontier/pull/2063) |
+| raystack/frontier | [Stop creating a product removing a shared feature from its other products](https://github.com/raystack/frontier/pull/2064) |
 
 <details>
-<summary><strong>Open (51)</strong> — click to expand full list</summary>
+<summary><strong>Open (49)</strong> — click to expand full list</summary>
 
 | Project | Contribution |
 |---|---|
@@ -185,8 +187,6 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | facebookresearch/fairseq2 | [Drop null list rows consistently in parquet list filters](https://github.com/facebookresearch/fairseq2/pull/1533) |
 | meta/lexical | [Remove locally deleted types from the collab-v2 Yjs mapping](https://github.com/meta/lexical/pull/9984) |
 | grab/cursor-talk-to-figma-mcp | [Prevent log injection through channel names](https://github.com/grab/cursor-talk-to-figma-mcp/pull/203) |
-| raystack/frontier | [Set a connection deadline before the SMTP greeting is read](https://github.com/raystack/frontier/pull/2063) |
-| raystack/frontier | [Stop creating a product removing a shared feature from its other products](https://github.com/raystack/frontier/pull/2064) |
 | Telefonica/mistica-web | [Render the Placeholder svg as block so it obeys the declared height](https://github.com/Telefonica/mistica-web/pull/1830) |
 | raystack/frontier | [Support all RQL schema fields in SearchOrganizations filters](https://github.com/raystack/frontier/pull/2065) |
 | raystack/frontier | [Purge the project or group row when its create rolls back](https://github.com/raystack/frontier/pull/2066) |
