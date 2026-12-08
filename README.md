@@ -8,9 +8,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=FF6B8B&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;92+pull+requests+across+51+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;92+pull+requests+across+51+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;92+pull+requests+across+51+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts." alt="Open-source patches, upstream fixes, and regression tests. Bug bounty and vulnerability research in local labs. Building small security tools I'd otherwise write by hand. 92 pull requests across 51 open-source projects. Reproducible advisories — local containers, never third-party hosts.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=FF6B8B&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;94+pull+requests+across+51+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;94+pull+requests+across+51+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts.">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1300&color=C43658&center=true&vCenter=true&width=720&height=34&lines=Open-source+patches%2C+upstream+fixes%2C+and+regression+tests.;Bug+bounty+%26+vulnerability+research+in+local+labs.;Building+small+security+tools+I%27d+otherwise+write+by+hand.;94+pull+requests+across+51+open-source+projects.;Reproducible+advisories+%E2%80%94+local+containers%2C+never+third-party+hosts." alt="Open-source patches, upstream fixes, and regression tests. Bug bounty and vulnerability research in local labs. Building small security tools I'd otherwise write by hand. 94 pull requests across 51 open-source projects. Reproducible advisories — local containers, never third-party hosts.">
   </picture>
 </p>
 
@@ -78,13 +78,13 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-opensource-dark.svg"><img src="./assets/icon-opensource-light.svg" width="22" height="22" align="absmiddle" alt=""></picture> Open source
 
-92 pull requests across 51 projects: **43 merged**, **49 open**.
+94 pull requests across 51 projects: **43 merged**, **51 open**.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-summary-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/pr-summary-light.svg">
-    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 92 pull requests across 51 projects — 43 merged (46.7%) and 49 open (53.3%)" width="840">
+    <img src="./assets/pr-summary-light.svg" alt="Open source summary: 94 pull requests across 51 projects — 43 merged (45.7%) and 51 open (54.3%)" width="840">
   </picture>
 </p>
 
@@ -137,7 +137,7 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | raystack/frontier | [Stop creating a product removing a shared feature from its other products](https://github.com/raystack/frontier/pull/2064) |
 
 <details>
-<summary><strong>Open (49)</strong> — click to expand full list</summary>
+<summary><strong>Open (51)</strong> — click to expand full list</summary>
 
 | Project | Contribution |
 |---|---|
@@ -190,6 +190,8 @@ Portfolio: [0xabcd01.github.io](https://0xabcd01.github.io/)
 | Telefonica/mistica-web | [Render the Placeholder svg as block so it obeys the declared height](https://github.com/Telefonica/mistica-web/pull/1830) |
 | raystack/frontier | [Support all RQL schema fields in SearchOrganizations filters](https://github.com/raystack/frontier/pull/2065) |
 | raystack/frontier | [Purge the project or group row when its create rolls back](https://github.com/raystack/frontier/pull/2066) |
+| anthropics/claude-code-action | [Accept 64-character SHA-256 head SHAs in setupBranch](https://github.com/anthropics/claude-code-action/pull/2151) |
+| cloudflare/quiche | [Shift CUBIC epoch across app-limited periods with bytes in flight](https://github.com/cloudflare/quiche/pull/2937) |
 
 </details>
 
