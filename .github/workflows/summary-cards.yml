@@ -27,6 +27,14 @@ jobs:
           ANIMATION: load
           AUTO_PUSH: false
 
+      # The action wipes profile-summary-card-output/ on every run, so the
+      # light cards must be recolored and stashed outside it before the
+      # dark generation runs, or nord_bright is deleted before recoloring.
+      - name: Recolor and stash light cards
+        run: |
+          python3 assets/recolor_summary_cards.py
+          mv profile-summary-card-output/soft-studio-light "$RUNNER_TEMP/soft-studio-light"
+
       - name: Generate dark base summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
@@ -38,8 +46,10 @@ jobs:
           ANIMATION: load
           AUTO_PUSH: false
 
-      - name: Apply Soft Studio palette tokens
-        run: python3 assets/recolor_summary_cards.py
+      - name: Restore light cards and apply Soft Studio palette tokens
+        run: |
+          mv "$RUNNER_TEMP/soft-studio-light" profile-summary-card-output/soft-studio-light
+          python3 assets/recolor_summary_cards.py
 
       - name: Commit updated Soft Studio summary cards
         run: |
